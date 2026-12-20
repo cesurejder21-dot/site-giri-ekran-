@@ -1,0 +1,5 @@
+# Yerel editör ve işletim sistemi dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
